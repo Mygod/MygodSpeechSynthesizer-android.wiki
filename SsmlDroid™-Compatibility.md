@@ -16,8 +16,6 @@
 * Incompatible: Generic attributes
 
 ### Other Engines (Android 5.0 and above)
-Note: Some of the features might not be compatible according to the engine you chose.
-
 * Compatible: `earcon` (wav only when synthesizing to file)
 
 Everything else depends on the engine itself.
